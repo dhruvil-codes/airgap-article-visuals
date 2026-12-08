@@ -1,0 +1,15 @@
+{
+  "slot": "final-comparison",
+  "gif": "C:\\Users\\Dhruvil\\.duskbot\\task-workspaces\\a68d8dba-c126-4917-a467-9c1ffa80f71b\\51019703-c544-472d-b043-25baa81940ba\\sandbox-animations\\gif\\final-comparison.gif",
+  "svg": "C:\\Users\\Dhruvil\\.duskbot\\task-workspaces\\a68d8dba-c126-4917-a467-9c1ffa80f71b\\51019703-c544-472d-b043-25baa81940ba\\sandbox-animations\\svg\\final-comparison.svg",
+  "gif_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/gif/final-comparison.gif",
+  "svg_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/svg/final-comparison.svg",
+  "width": 1200,
+  "height": 940,
+  "frames": 80,
+  "duration_ms": 8000,
+  "loop": 0,
+  "bytes": 99622,
+  "unique_frames": 67,
+  "megapixels": 90.24
+}
