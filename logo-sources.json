@@ -1,0 +1,7 @@
+{
+  "docker": "https://www.docker.com/app/uploads/brand/logo/docker-mark-ether.svg",
+  "gvisor": "https://gvisor.dev/assets/logos/logo_solo_on_dark.svg",
+  "kata": "https://katacontainers.io/static/logo-db9de544cdd990e1f6e22542da17976b.svg",
+  "firecracker": "https://firecracker-microvm.github.io/img/firecracker-logo@3x.png",
+  "airgap": "https://www.useairgap.dev/favicon.svg"
+}
