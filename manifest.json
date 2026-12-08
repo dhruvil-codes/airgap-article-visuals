@@ -11,7 +11,9 @@
     "bytes": 76527,
     "unique_frames": 64,
     "megapixels": 69.12,
-    "text_within_canvas": true
+    "text_within_canvas": true,
+    "gif_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/gif/docker-internals.gif",
+    "svg_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/svg/docker-internals.svg"
   },
   {
     "slot": "gvisor-internals",
@@ -25,7 +27,9 @@
     "bytes": 80600,
     "unique_frames": 64,
     "megapixels": 69.12,
-    "text_within_canvas": true
+    "text_within_canvas": true,
+    "gif_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/gif/gvisor-internals.gif",
+    "svg_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/svg/gvisor-internals.svg"
   },
   {
     "slot": "kata-internals",
@@ -39,7 +43,9 @@
     "bytes": 79323,
     "unique_frames": 64,
     "megapixels": 69.12,
-    "text_within_canvas": true
+    "text_within_canvas": true,
+    "gif_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/gif/kata-internals.gif",
+    "svg_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/svg/kata-internals.svg"
   },
   {
     "slot": "firecracker-internals",
@@ -53,7 +59,9 @@
     "bytes": 83430,
     "unique_frames": 74,
     "megapixels": 69.12,
-    "text_within_canvas": true
+    "text_within_canvas": true,
+    "gif_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/gif/firecracker-internals.gif",
+    "svg_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/svg/firecracker-internals.svg"
   },
   {
     "slot": "same-attack",
@@ -67,7 +75,9 @@
     "bytes": 78713,
     "unique_frames": 71,
     "megapixels": 69.12,
-    "text_within_canvas": true
+    "text_within_canvas": true,
+    "gif_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/gif/same-attack.gif",
+    "svg_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/svg/same-attack.svg"
   },
   {
     "slot": "workflow-layers",
@@ -81,6 +91,8 @@
     "bytes": 89657,
     "unique_frames": 78,
     "megapixels": 69.12,
-    "text_within_canvas": true
+    "text_within_canvas": true,
+    "gif_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/gif/workflow-layers.gif",
+    "svg_url": "https://raw.githubusercontent.com/dhruvil-codes/airgap-article-visuals/main/svg/workflow-layers.svg"
   }
 ]
